@@ -102,7 +102,7 @@
                 </div>
                 <div class="footer-col">
                     <h4>Contact</h4>
-                    <a href="tel:0651193050">06 – 511 930 50</a>
+                    <button type="button" data-pm="MDUwMzkxMTU2MA==" data-label="{n}">Toon telefoonnummer</button>
                     <a href="mailto:info@peterboomsport.nl">info@peterboomsport.nl</a>
                     <a href="https://www.instagram.com/boomsport2000/" target="_blank">Instagram</a>
                     <a href="https://www.facebook.com/p/Boom-Sport-100072180356416/" target="_blank">Facebook</a>
@@ -116,5 +116,24 @@
     </footer>
 
     <script src="js/main.js"></script>
+<style>button[data-pm]{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:.15em;cursor:pointer}button.btn[data-pm]{text-decoration:none}</style>
+<script>
+// Peter's mobile: stored reversed and base64-encoded, only put together on click, so it stays out of
+// scraped call lists (rule: ~/areas/perceptum/clients/CLAUDE.md, "Phone numbers").
+document.querySelectorAll('[data-pm]').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    var d = atob(el.getAttribute('data-pm')).split('').reverse().join('');
+    var shown = d.slice(0, 2) + ' \u2013 ' + d.slice(2, 5) + ' ' + d.slice(5, 8) + ' ' + d.slice(8);
+    if (el.getAttribute('data-wa') !== null) { e.preventDefault(); window.open('https://wa.me/31' + d.slice(1), '_blank', 'noopener'); return; }
+    var a = document.createElement('a');
+    a.href = 'tel:' + d;
+    a.className = el.className;
+    if (el.getAttribute('style')) a.setAttribute('style', el.getAttribute('style'));
+    a.textContent = (el.getAttribute('data-label') || '{n}').replace('{n}', shown);
+    el.replaceWith(a);
+    a.focus();
+  });
+});
+</script>
 </body>
 </html>

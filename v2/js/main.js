@@ -70,7 +70,7 @@ if (form) {
         } catch {
             btn.disabled = false;
             btn.textContent = 'Verstuur bericht';
-            alert('Er ging iets mis. Probeer het nog eens of bel 06 – 511 930 50.');
+            alert('Er ging iets mis. Probeer het nog eens of bel ons (het nummer staat bij Contact).');
         }
     });
 }
