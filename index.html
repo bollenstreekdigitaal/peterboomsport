@@ -1050,6 +1050,7 @@
         }
     </style>
     <script src="https://analytics.perceptum.nl/liveview.js?key=lv_live_3Lg0jP5H8Njk0Ij4ZMGrSv0s8LcEAxtp" defer></script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -1324,7 +1325,9 @@
                     <option>Gratis Kennismaking</option>
                 </select>
                 <textarea name="bericht" placeholder="Vertel iets over je doelen of stel een vraag..."></textarea>
-                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="website">Laat dit veld leeg</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+                <input type="hidden" name="_ts" value="">
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAADfizN2jmXuQ5mdb" data-language="nl"></div>
                 <button type="submit" class="form-submit">Verstuur Bericht →</button>
             </form>
         </div>
@@ -1405,7 +1408,8 @@
                 nav.classList.remove('scrolled');
             }
         });
-        // Contact form — Formbridge
+        // Contact form — Formbridge (spam layers: honeypot "website", load time, Turnstile)
+        document.querySelector('#contactForm [name="_ts"]').value = String(Date.now());
         document.getElementById('contactForm').addEventListener('submit', async function(e) {
             e.preventDefault();
             const form = this;
@@ -1414,7 +1418,7 @@
             btn.textContent = 'Versturen...';
 
             const data = Object.fromEntries(new FormData(form));
-            data._ts = Date.now();
+            data._gotcha = data.website || ''; delete data.website;
 
             try {
                 const res = await fetch('https://forms.perceptum.nl/api/v1/s/f_12b2c5badffa', {
@@ -1433,6 +1437,7 @@
                     throw new Error('Server error');
                 }
             } catch (err) {
+                if (window.turnstile) window.turnstile.reset();
                 btn.disabled = false;
                 btn.textContent = 'Verstuur Bericht →';
                 alert('Er ging iets mis. Probeer het nog eens of bel 06 – 511 930 50.');
