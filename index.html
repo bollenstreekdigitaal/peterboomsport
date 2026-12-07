@@ -420,6 +420,31 @@
             max-width: 600px;
         }
 
+        /* ===== ROOSTER ===== */
+        #rooster { background: var(--bg-darker); }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .nav-links { gap: 1.1rem; }
+            .nav-links a, .nav-cta, .nav-logo { white-space: nowrap; }
+            .nav-logo { gap: 0.5rem; }
+            .nav-logo-text, nav.scrolled .nav-logo-text { font-size: 1.1rem; }
+            .nav-inner { gap: 0.75rem; }
+            .nav-cta { padding-left: 0.9rem; padding-right: 0.9rem; }
+        }
+        .rooster-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+        .dag { flex: 1 1 300px; max-width: 350px; background: var(--bg-darkest); border-radius: 16px; padding: 1.75rem; border-top: 3px solid var(--teal); }
+        .dag h3 { font-size: 1.25rem; color: var(--white-pure); }
+        .dag .soort { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; }
+        .dag ul { list-style: none; }
+        .dag li { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.75rem 0; border-top: 1px solid rgba(255,255,255,0.08); }
+        .dag .uur { min-width: 3rem; font-weight: 600; color: var(--white-pure); }
+        .dag .uur:empty { display: none; }
+        .dag .les { flex: 1; color: var(--text-light); }
+        .dag .les small { display: block; color: var(--text-muted); }
+        .dag .plek { font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--teal); color: var(--bg-darkest); white-space: nowrap; }
+        .dag li.vol .plek { background: transparent; color: var(--text-muted); border: 1px solid rgba(255,255,255,0.2); }
+        .rooster-cta { text-align: center; margin-top: 2.5rem; }
+        .rooster-cta p { color: var(--text-muted); font-size: 0.85rem; margin-top: 1rem; }
+
         /* ===== AANBOD ===== */
         #aanbod { background: var(--bg-darkest); }
 
@@ -1067,6 +1092,7 @@
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#aanbod">Aanbod</a></li>
+                <li><a href="#rooster">Lestijden</a></li>
                 <li><a href="#over">Over Peter</a></li>
                 <li><a href="#werkwijze">Werkwijze</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -1180,6 +1206,60 @@
                 <p>Teambuilding die verder gaat dan een middagje klimmen. Fysieke uitdaging gecombineerd met mentale coaching voor je team.</p>
                 <span class="aanbod-tag tag-beide">Fysiek & Mentaal</span>
             </div>
+        </div>
+    </section>
+
+    <!-- ROOSTER -->
+    <section id="rooster">
+        <div class="section-header">
+            <div class="section-label">Lestijden</div>
+            <h2 class="section-title">Wanneer we trainen</h2>
+            <p class="section-desc">De maandag en woensdag zijn vol. Nieuw: op vrijdag en zaterdag kun je terecht voor personal training en teamtraining, op aanvraag.</p>
+        </div>
+        <div class="rooster-grid">
+            <div class="dag reveal">
+                <h3>Maandagavond</h3>
+                <p class="soort">Small group training</p>
+                <ul>
+                    <li class="vol"><span class="uur">19.15</span><span class="les">Full body circuittraining<small>Trainer Sem Boom</small></span><span class="plek">Vol</span></li>
+                    <li class="vol"><span class="uur">20.15</span><span class="les">Boksconditietraining<small>Trainer Peter Boom</small></span><span class="plek">Vol</span></li>
+                </ul>
+            </div>
+            <div class="dag reveal">
+                <h3>Dinsdagavond</h3>
+                <p class="soort">Teamtraining op aanvraag</p>
+                <ul>
+                    <li><span class="uur"></span><span class="les">Nog een paar data vrij</span><span class="plek">Beperkt</span></li>
+                </ul>
+            </div>
+            <div class="dag reveal">
+                <h3>Woensdagavond</h3>
+                <p class="soort">Small group training</p>
+                <ul>
+                    <li class="vol"><span class="uur">19.00</span><span class="les">Boksconditietraining<small>Trainer Peter Boom</small></span><span class="plek">Vol</span></li>
+                    <li class="vol"><span class="uur">20.00</span><span class="les">Training op aanvraag</span><span class="plek">Vol</span></li>
+                </ul>
+            </div>
+            <div class="dag reveal">
+                <h3>Donderdagavond</h3>
+                <p class="soort">Teamtraining op aanvraag</p>
+                <ul>
+                    <li class="vol"><span class="uur">18.00</span><span class="les">Teamtraining</span><span class="plek">Vol tot februari</span></li>
+                    <li class="vol"><span class="uur">19.00</span><span class="les">Teamtraining</span><span class="plek">Vol tot februari</span></li>
+                </ul>
+            </div>
+            <div class="dag reveal">
+                <h3>Vrijdag en zaterdag</h3>
+                <p class="soort">Nieuw opengesteld</p>
+                <ul>
+                    <li><span class="uur"></span><span class="les">Personal training</span><span class="plek">Op aanvraag</span></li>
+                    <li><span class="uur"></span><span class="les">Teamtraining</span><span class="plek">Op aanvraag</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="rooster-cta">
+            <a href="#contact" class="btn-gradient">Vraag naar een plek →</a>
+            <p>Stand van december 2026.</p>
         </div>
     </section>
 
