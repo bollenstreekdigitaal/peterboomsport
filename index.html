@@ -1065,6 +1065,22 @@
         @media (max-width: 768px) {
             nav { padding: 0.8rem 1.5rem; }
 
+            /* The blur sits on a layer behind the bar here: backdrop-filter on the nav
+               itself would box the fixed menu overlay inside the bar. */
+            nav {
+                backdrop-filter: none;
+                -webkit-backdrop-filter: none;
+            }
+
+            nav::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                z-index: -1;
+                backdrop-filter: blur(24px);
+                -webkit-backdrop-filter: blur(24px);
+            }
+
             .nav-logo-icon img {
                 height: 40px;
             }
