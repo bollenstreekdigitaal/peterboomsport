@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacyverklaring | Boom Sport</title>
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#3DBCB0">
+    <meta name="description" content="Welke gegevens de website van Boom Sport van je verwerkt, waarom, en waar ze terechtkomen.">
+    <link rel="canonical" href="https://peterboomsport.nl/privacy/">
+
+    <style>
+        /* Same fonts, colours and building blocks as the homepage (index.html) */
+        @font-face {
+            font-family: 'DM Sans';
+            font-style: normal;
+            font-weight: 300 700;
+            font-display: swap;
+            src: url('/fonts/dm-sans-latin-300-700.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Outfit';
+            font-style: normal;
+            font-weight: 600 900;
+            font-display: swap;
+            src: url('/fonts/outfit-latin-600-900.woff2') format('woff2');
+        }
+
+        :root {
+            --bg-dark: #485468;
+            --bg-darker: #3b4557;
+            --bg-darkest: #2f3847;
+            --yellow: #D4A843;
+            --green: #6B9E3A;
+            --teal: #3DBCB0;
+            --blue: #4AA8D4;
+            --lime: #A8C846;
+            --white: #F8F9FA;
+            --text-muted: #C0C7D4;
+            --text-light: #C5CCDA;
+            --teal-text: #7ADCD2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg-darkest);
+            color: var(--white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .gradient-line {
+            height: 4px;
+            background: linear-gradient(90deg, var(--yellow), var(--lime), var(--green), var(--teal), var(--blue), var(--teal), var(--green), var(--lime), var(--yellow));
+        }
+
+        nav {
+            padding: 1rem 2rem;
+            background: var(--bg-darkest);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .nav-inner {
+            max-width: 1024px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+
+        .nav-logo-icon img {
+            height: 40px;
+            width: auto;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .nav-logo-text {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: 0.05em;
+            color: var(--white);
+        }
+
+        .nav-back {
+            color: var(--white);
+            font-weight: 500;
+            font-size: 0.95rem;
+            text-underline-offset: 0.2em;
+        }
+
+        main {
+            padding: 4rem 2rem 5rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--teal-text);
+            margin-bottom: 0.8rem;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 3rem 0 1rem;
+        }
+
+        h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 1.75rem 0 0.5rem;
+        }
+
+        p, li {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        p { margin-bottom: 1rem; }
+
+        ul {
+            margin: 0 0 1rem 1.25rem;
+        }
+
+        li { margin-bottom: 0.4rem; }
+
+        .intro {
+            font-size: 1.15rem;
+            color: var(--white);
+        }
+
+        .datum {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        main a {
+            color: var(--teal-text);
+            text-underline-offset: 0.2em;
+        }
+
+        address {
+            font-style: normal;
+            color: var(--text-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.9em;
+            background: var(--bg-darker);
+            padding: 0.1em 0.4em;
+            border-radius: 4px;
+        }
+
+        .terug {
+            margin-top: 3rem;
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--teal-text);
+            outline-offset: 3px;
+        }
+
+        footer {
+            background: var(--bg-darkest);
+            padding: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            max-width: 1024px;
+            margin: 0 auto;
+        }
+
+        .footer-bottom p {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin: 0;
+        }
+
+        .footer-bottom a {
+            color: var(--teal-text);
+        }
+
+        @media (max-width: 768px) {
+            nav { padding: 0.8rem 1.5rem; }
+            .nav-logo-text { font-size: 1.1rem; }
+            main { padding: 3rem 1.5rem 4rem; }
+            .footer-bottom { flex-direction: column; gap: 0.8rem; text-align: center; }
+        }
+    </style>
+    <script src="https://analytics.perceptum.nl/liveview.js?key=lv_live_3Lg0jP5H8Njk0Ij4ZMGrSv0s8LcEAxtp" defer></script>
+</head>
+<body>
+
+    <div class="gradient-line"></div>
+
+    <nav aria-label="Hoofdmenu">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">
+                <div class="nav-logo-icon">
+                    <img src="/logo-icon.png" alt="">
+                </div>
+                <span class="nav-logo-text">Boom Sport</span>
+            </a>
+            <a href="/" class="nav-back">Terug naar de site</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="section-label">Privacy</div>
+            <h1>Privacyverklaring</h1>
+            <p class="intro">Hier lees je welke gegevens deze website van je verwerkt, waarom, en waar ze terechtkomen. Deze verklaring gaat over de website peterboomsport.nl.</p>
+            <p class="datum">Laatst bijgewerkt: 22 december 2026</p>
+
+            <h2>Wie zijn wij</h2>
+            <address>
+                Boom Sport, Fysieke- en Mentale Trainingen<br>
+                Slijperij 7, 2211 SK Noordwijkerhout<br>
+                KvK 63793334<br>
+                <a href="mailto:info@peterboomsport.nl">info@peterboomsport.nl</a>
+            </address>
+            <p>Boom Sport is verantwoordelijk voor de gegevens die via deze website binnenkomen. Heb je een vraag over je gegevens? Mail ons.</p>
+
+            <h2>Als je het contactformulier invult</h2>
+            <h3>Wat we van je krijgen</h3>
+            <ul>
+                <li>Je naam en e-mailadres.</li>
+                <li>Je telefoonnummer, als je dat invult.</li>
+                <li>Waar je in geïnteresseerd bent en wat je in je bericht schrijft.</li>
+                <li>Het formulier slaat er zelf bij op: het tijdstip, je IP-adres, het type browser dat je gebruikt en de pagina waar je vandaan kwam.</li>
+            </ul>
+            <h3>Waarom</h3>
+            <p>Om je vraag te beantwoorden en een afspraak met je te maken. Het IP-adres en het type browser gebruiken we om spam en misbruik van het formulier tegen te houden.</p>
+            <h3>Waar het terechtkomt</h3>
+            <p>Het formulier draait op Formbridge. Dat is de formulierdienst van Perceptum, het bedrijf achter onze websitebouwer Bollenstreek Digitaal. Formbridge bewaart je bericht in een database in Frankfurt, Duitsland. Die database staat bij Neon, op servers van Amazon Web Services. De dienst zelf draait bij hostingbedrijf Railway.</p>
+            <p>Daarna stuurt Formbridge een e-mail met je bericht naar info@peterboomsport.nl. In die mail staat ook je IP-adres. Het versturen gaat via de maildienst Resend.</p>
+            <h3>Controle tegen spam</h3>
+            <p>In het formulier zit een controle die mensen van spamrobots onderscheidt: Turnstile van Cloudflare. Het script daarvan wordt geladen zodra je de homepage opent. Cloudflare krijgt dan je IP-adres en gegevens over je browser. Verstuur je het formulier, dan laat Formbridge de uitkomst van de controle bij Cloudflare nakijken en stuurt daarbij je IP-adres mee.</p>
+
+            <h2>Bezoekcijfers</h2>
+            <p>We tellen hoeveel mensen de site bezoeken en welke onderdelen ze bekijken. Dat doen we met LiveView Analytics, ook van Perceptum. LiveView draait bij hostingbedrijf Railway.</p>
+            <h3>Geen cookies, wel een nummer in je browser</h3>
+            <p>LiveView plaatst geen cookies. Het zet wel twee dingen in je browser:</p>
+            <ul>
+                <li>Een willekeurig nummer (<code>lv_vid</code>, in localStorage). Daaraan ziet LiveView dat je vaker op deze site komt. Het nummer blijft staan tot je het zelf wist.</li>
+                <li>Een nummer voor je bezoek (<code>lv_session</code>, in sessionStorage). Dat verdwijnt als je het tabblad sluit.</li>
+            </ul>
+            <p>In die nummers zit geen naam of e-mailadres. Ze werken alleen op deze website. Je kunt ze weghalen door in je browser de sitegegevens van peterboomsport.nl te wissen.</p>
+            <h3>Wat LiveView meet</h3>
+            <ul>
+                <li>Welke pagina je bekijkt en vanaf welke website je kwam.</li>
+                <li>Hoe lang de pagina open stond en hoe ver je naar beneden scrolde.</li>
+                <li>Je soort apparaat, je browser en besturingssysteem, en de grootte van je scherm.</li>
+                <li>De taal en de tijdzone van je browser, en het land dat daarbij hoort.</li>
+            </ul>
+            <p>LiveView slaat je IP-adres niet op. Wat je in het formulier typt, ziet LiveView niet.</p>
+            <h3>Hoe lang</h3>
+            <p>De losse regels per bezoek verwijdert LiveView na 90 dagen. De opgetelde cijfers per dag blijven bewaard. Ook het willekeurige nummer blijft bewaard, met de datum van je eerste en je laatste bezoek en het aantal bezoeken.</p>
+
+            <h2>Waar de website staat</h2>
+            <p>De website staat bij GitHub Pages. Om je de pagina te kunnen sturen, krijgt GitHub je IP-adres.</p>
+            <p>Op de site staan geen kaarten, video's of advertenties van andere bedrijven.</p>
+
+            <h2>Links naar Instagram en Facebook</h2>
+            <p>Op de site staan gewone links naar onze pagina's op Instagram en Facebook. Die bedrijven krijgen niets van je zolang je niet klikt. Klik je wel, dan gelden hun eigen regels.</p>
+
+            <h2>Bedrijven buiten Europa</h2>
+            <p>Cloudflare, GitHub, Neon, Railway en Resend zijn Amerikaanse bedrijven. Je gegevens kunnen dus ook bij die bedrijven in de Verenigde Staten terechtkomen.</p>
+
+            <h2>Wat je kunt vragen</h2>
+            <p>Je mag ons vragen welke gegevens we van je hebben. Je mag ze laten verbeteren of laten verwijderen. Mail naar <a href="mailto:info@peterboomsport.nl">info@peterboomsport.nl</a>.</p>
+            <p>Ben je het niet eens met hoe we met je gegevens omgaan? Laat het ons weten. Je kunt ook een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
+
+            <p class="terug"><a href="/">Terug naar de site</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2026 Boom Sport. KvK 63793334.</p>
+            <p>Website door <a href="https://bollenstreekdigitaal.nl" target="_blank" rel="noopener">Bollenstreek Digitaal</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
